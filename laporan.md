@@ -1,9 +1,8 @@
-
 # Laporan Praktikum Pertemuan 5 — Pemrograman Web 1
 
 **Nama:** Muhammad Mudrikah Hanafi  
 **NIM:** 2510010222  
-**Kelas:** 3A Reg BJB
+**Kelas:** (Isi kelas kamu)
 
 ## Percobaan 1 — Box Model
 
@@ -34,14 +33,14 @@
 
 | No | Eksperimen | Hasil Pengamatan |
 |---|---|---|
-| 1 | display: flex | Item tersusun horizontal. |
+| 1 | display: flex | Item tersusun secara horizontal. |
 | 2 | space-between | Item pertama di kiri dan terakhir di kanan. |
 | 3 | space-evenly | Jarak antar-item dan tepi container sama. |
 | 4 | align-items: stretch dan center | Stretch memenuhi tinggi container, sedangkan center menempatkan item di tengah. |
 | 5 | flex-direction: column | Item tersusun vertikal dan berada di tengah dengan justify-content: center. |
 | 6 | flex-wrap | Item dapat menyusut atau berpindah ke baris berikutnya. |
 | 7 | flex-grow | Item B mengambil ruang kosong yang tersedia. |
-| 8 | flex | Item A tetap 200px, sedangkan B dan C berbagi sisa ruang dengan perbandingan 1:2. |
+| 8 | flex | Item A memiliki lebar tetap 200px, sedangkan B dan C berbagi sisa ruang dengan perbandingan 1:2. |
 | 9 | order: -1 | Item C berpindah ke urutan pertama. |
 | 10 | margin-left: auto | Item C terdorong ke kanan. |
 | 11 | gap: 24px | Memberikan jarak 24px antar-item. |
@@ -53,12 +52,12 @@
 | No | Eksperimen | Hasil Pengamatan |
 |---|---|---|
 | 1 | Header sticky | Header tetap menempel di bagian atas saat halaman digulir. |
-| 2a | Fixed tanpa padding-top | Konten tertutup oleh header. |
+| 2a | Fixed tanpa padding-top | Konten dapat tertutup oleh header. |
 | 2b | Fixed dengan padding-top 64px | Konten bergeser ke bawah sehingga tidak tertutup header. |
-| 3 | .notif tanpa position: relative | Badge berpindah mengikuti acuan posisi terdekat lainnya. |
+| 3 | .notif tanpa position: relative | Badge mengikuti acuan posisi terdekat lainnya. |
 | 4 | z-index 3 dan 5 | Elemen dengan z-index 5 berada di depan elemen dengan z-index 3. |
 | 5 | Header z-index 1 | Kotak dengan z-index lebih tinggi dapat menutupi header. |
-| 6 | Tombol bantuan pada layar 375px | Tombol tetap berada di pojok kanan bawah saat halaman digulir. |
+| 6 | Tombol Bantuan pada layar 375px | Tombol tetap berada di pojok kanan bawah saat halaman digulir. |
 
 ## Percobaan 4 — Dashboard SIAKAD Mini
 
@@ -66,7 +65,7 @@ Dashboard dibuat menggunakan HTML dan CSS dengan komponen berikut:
 
 1. Navbar dengan posisi sticky.
 2. Tombol notifikasi dengan badge.
-3. Profil Admin Prodi dan avatar.
+3. Profil Admin Prodi dengan avatar.
 4. Tombol Logout.
 5. Sidebar dengan lima menu utama.
 6. Menu Pengaturan di bagian bawah sidebar.
@@ -87,7 +86,7 @@ Dashboard dibuat menggunakan HTML dan CSS dengan komponen berikut:
 
 ### 1. Mengapa menggunakan box-sizing: border-box?
 
-Agar ukuran elemen sudah mencakup padding dan border. Dengan begitu, ukuran elemen lebih mudah diatur.
+Agar ukuran elemen sudah mencakup padding dan border. Dengan begitu, ukuran elemen lebih mudah diatur dan tidak bertambah di luar ukuran yang ditentukan.
 
 ### 2. Apa yang dimaksud main axis dan cross axis pada Flexbox?
 
@@ -107,8 +106,8 @@ Sticky mengikuti alur halaman dan menempel ketika mencapai posisi tertentu. Fixe
 
 ### 6. Apa fungsi flex: 1 pada wrapper?
 
-Flex: 1 membuat wrapper mengambil ruang kosong yang tersedia. Jika dihapus, wrapper tidak lagi otomatis mengisi ruang yang tersisa.
+Flex: 1 membuat wrapper mengambil ruang kosong yang tersedia. Jika dihapus, wrapper tidak lagi otomatis mengisi ruang yang tersisa sehingga tata letak dapat berubah.
 
 ## Kesimpulan
 
-Melalui praktikum ini, saya mempelajari Box Model, Flexbox, Positioning, serta penerapannya dalam membuat Dashboard SIAKAD Mini. Saya memahami cara mengatur ukuran, jarak, posisi, dan susunan elemen menggunakan CSS. Saya juga mempelajari cara membuat tampilan web responsif untuk desktop dan mobile. Kendala yang saya temui adalah menyesuaikan posisi beberapa elemen agar tampil dengan benar. Setelah melakukan pengujian dan perbaikan, dashboard berhasil ditampilkan sesuai kebutuhan praktikum.
+Melalui praktikum ini, saya mempelajari Box Model, Flexbox, Positioning, serta penerapannya dalam membuat Dashboard SIAKAD Mini. Saya memahami cara mengatur ukuran, jarak, posisi, dan susunan elemen menggunakan CSS. Saya juga mempelajari cara membuat tampilan web responsif untuk desktop dan mobile. Kendala yang saya temui adalah menyesuaikan posisi beberapa elemen agar tampil dengan benar. Setelah melakukan perbaikan, proyek praktikum menjadi lebih lengkap.

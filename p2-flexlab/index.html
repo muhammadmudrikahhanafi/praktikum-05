@@ -5,33 +5,260 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>P2 — Flexbox Lab</title>
+
   <style>
-    * { box-sizing: border-box; }
-    body { font-family: system-ui, sans-serif; margin: 24px; }
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: system-ui, sans-serif;
+      margin: 24px;
+      color: #212529;
+    }
+
+    section {
+      margin-bottom: 35px;
+    }
 
     .lab {
-      width: 1000px;
-      height: 240px;
-      outline: 3px dashed #1f5c99;
+      display: flex;
+      width: 100%;
+      max-width: 1000px;
+      min-height: 120px;
+      outline: 2px dashed #1f5c99;
       background: #e8eef5;
     }
 
     .item {
       padding: 16px;
-      color: #fff;
+      color: white;
       font-weight: 600;
     }
-    .a { background: #1e3a5f; }
-    .b { background: #b45309; }
-    .c { background: #2f6f4f; }
+
+    .a {
+      background: #1e3a5f;
+    }
+
+    .b {
+      background: #b45309;
+    }
+
+    .c {
+      background: #2f6f4f;
+    }
+
+    /* Percobaan 2 */
+    .between {
+      justify-content: space-between;
+    }
+
+    /* Percobaan 3 */
+    .evenly {
+      justify-content: space-evenly;
+    }
+
+    /* Percobaan 4 */
+    .stretch {
+      align-items: stretch;
+    }
+
+    .center {
+      align-items: center;
+    }
+
+    .center .item {
+      min-height: 60px;
+    }
+
+    /* Percobaan 5 */
+    .column {
+      flex-direction: column;
+      justify-content: center;
+      height: 300px;
+    }
+
+    /* Percobaan 6 */
+    .nowrap {
+      flex-wrap: nowrap;
+      width: 1000px;
+    }
+
+    .wrap {
+      flex-wrap: wrap;
+      width: 1000px;
+    }
+
+    .item-kecil {
+      flex: 0 0 200px;
+      min-height: 70px;
+    }
+
+    /* Percobaan 7 */
+    .grow .b {
+      flex-grow: 1;
+    }
+
+    /* Percobaan 8 */
+    .ratio .a {
+      flex: 0 0 200px;
+    }
+
+    .ratio .b {
+      flex: 1;
+    }
+
+    .ratio .c {
+      flex: 2;
+    }
+
+    /* Percobaan 9 */
+    .order .c {
+      order: -1;
+    }
+
+    /* Percobaan 10 */
+    .auto .c {
+      margin-left: auto;
+    }
+
+    /* Percobaan 11 */
+    .gap {
+      gap: 24px;
+    }
   </style>
 </head>
+
 <body>
+
   <h1>Percobaan 2 — Flexbox Lab</h1>
-  <div class="lab">
-    <div class="item a">A</div>
-    <div class="item b">B dengan teks lebih panjang</div>
-    <div class="item c">C</div>
-</div>
+
+  <section>
+    <h2>1. Display Flex</h2>
+    <div class="lab">
+      <div class="item a">A</div>
+      <div class="item b">B</div>
+      <div class="item c">C</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>2. Justify Content: Space Between</h2>
+    <div class="lab between">
+      <div class="item a">A</div>
+      <div class="item b">B</div>
+      <div class="item c">C</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>3. Justify Content: Space Evenly</h2>
+    <div class="lab evenly">
+      <div class="item a">A</div>
+      <div class="item b">B</div>
+      <div class="item c">C</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>4. Align Items: Stretch dan Center</h2>
+
+    <h3>Stretch</h3>
+    <div class="lab stretch">
+      <div class="item a">A</div>
+      <div class="item b">B</div>
+      <div class="item c">C</div>
+    </div>
+
+    <h3>Center</h3>
+    <div class="lab center">
+      <div class="item a">A</div>
+      <div class="item b">B</div>
+      <div class="item c">C</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>5. Flex Direction: Column</h2>
+    <div class="lab column">
+      <div class="item a">A</div>
+      <div class="item b">B</div>
+      <div class="item c">C</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>6. Flex Wrap</h2>
+
+    <h3>Nowrap</h3>
+    <div class="lab nowrap">
+      <div class="item item-kecil a">1</div>
+      <div class="item item-kecil b">2</div>
+      <div class="item item-kecil c">3</div>
+      <div class="item item-kecil a">4</div>
+      <div class="item item-kecil b">5</div>
+      <div class="item item-kecil c">6</div>
+      <div class="item item-kecil a">7</div>
+      <div class="item item-kecil b">8</div>
+    </div>
+
+    <h3>Wrap</h3>
+    <div class="lab wrap">
+      <div class="item item-kecil a">1</div>
+      <div class="item item-kecil b">2</div>
+      <div class="item item-kecil c">3</div>
+      <div class="item item-kecil a">4</div>
+      <div class="item item-kecil b">5</div>
+      <div class="item item-kecil c">6</div>
+      <div class="item item-kecil a">7</div>
+      <div class="item item-kecil b">8</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>7. Flex Grow</h2>
+    <div class="lab grow">
+      <div class="item a">A</div>
+      <div class="item b">B mengambil ruang kosong</div>
+      <div class="item c">C</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>8. Perbandingan Flex 1 dan 2</h2>
+    <div class="lab ratio">
+      <div class="item a">A (200px)</div>
+      <div class="item b">B (flex: 1)</div>
+      <div class="item c">C (flex: 2)</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>9. Order</h2>
+    <div class="lab order">
+      <div class="item a">A</div>
+      <div class="item b">B</div>
+      <div class="item c">C</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>10. Margin Left Auto</h2>
+    <div class="lab auto">
+      <div class="item a">A</div>
+      <div class="item b">B</div>
+      <div class="item c">C</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>11. Gap 24px</h2>
+    <div class="lab gap">
+      <div class="item a">A</div>
+      <div class="item b">B</div>
+      <div class="item c">C</div>
+    </div>
+  </section>
+
 </body>
 </html>
